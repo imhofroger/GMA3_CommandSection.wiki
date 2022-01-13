@@ -1,11 +1,21 @@
-Install GrandMA3 Remote "APP"
+# Install GrandMA3 Remote "APP"
 
-Config GrandMA3 Console or OnPC
+## Config GrandMA3 Console or OnPC
+<table>
+<tr>
+<td>Config OCS Settings<br><br>Port: 8081<br>Prefix: GrandMA3<br>-ReveiveAll<br>-SendAll<br>-ReceiveCmdAll<br>-SendCmdAll</td>
+<td><img src="https://github.com/imhofroger/GMA3_TouchOSC_remote/blob/e36bb83c1196d3bdb79d6a5d1808c3c965375489/img/GrandMA31.jpg" width="100%"/>
+</td></tr>
+<tr><td>
+GrandMA3 Plugin
+https://github.com/imhofroger/GMA3_TouchOSC_remote/tree/main/GMA3-Plugin<br>
+<br>Not needed for TouchOSC File "noFB" No Feedback
+</td><td>
+<img src="https://github.com/imhofroger/GMA3_TouchOSC_remote/blob/d4d0dacfa334f630fef6eb808b055c7ce7f111a7/img/GrandMA32.png" width="100%"/>
+</td></tr>
+</table>
 
-
-Smartphone/Tablet
-Download TouchOCS App
-
+## Smartphone/Tablet
 <table>
 <tr>
 <td>Download TouchOCS File:</td>
@@ -39,7 +49,7 @@ Not needed for TouchOSC File "noFB" No Feedback</td><td>
 <img src="https://github.com/imhofroger/GMA3_TouchOSC_remote/blob/e17d8b203b5a9d4259bd75b60c0522554c2e4519/img/Smartphone_TouchOSC7.png" width="250"/>
 </td></tr>
 <tr><td>
-Phones IP
+IP from Phone
 <br>
 Not needed for TouchOSC File "noFB" No Feedback
 </td><td>
