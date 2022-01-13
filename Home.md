@@ -33,12 +33,15 @@ Scroll rigth till Connection</td><td>
 <img src="https://github.com/imhofroger/GMA3_TouchOSC_remote/blob/e17d8b203b5a9d4259bd75b60c0522554c2e4519/img/Smartphone_TouchOSC6.png" width="250"/>
 </td></tr>
 <tr><td>
-Set Host IP -IP From GrandMA3 System - Port Send and Receive to 8081<br>
-The Phones IP -needed for config in GrandMA3- open info (i)</td><td>
+Set Host IP -IP From GrandMA3 System - Port Send and Receive to 8081<br><br>
+The Phones IP -needed for config in GrandMA3- open info (i)<br>
+Not needed for TouchOSC File "noFB" No Feedback</td><td>
 <img src="https://github.com/imhofroger/GMA3_TouchOSC_remote/blob/e17d8b203b5a9d4259bd75b60c0522554c2e4519/img/Smartphone_TouchOSC7.png" width="250"/>
 </td></tr>
 <tr><td>
 Phones IP
+<br>
+Not needed for TouchOSC File "noFB" No Feedback
 </td><td>
 <img src="https://github.com/imhofroger/GMA3_TouchOSC_remote/blob/e17d8b203b5a9d4259bd75b60c0522554c2e4519/img/Smartphone_TouchOSC8.png" width="250"/>
 </td></tr>
